@@ -31,4 +31,4 @@ VR 환경에서 플레이어가 직접 고고학자가 되어 공룡 화석을 �
 - 클로드와 대화해서 기획 내용 정리해서 Readme.md에 저장
 - 프로토타입 플레이 영상 녹화해서 피드백 진행
 
-
+[공룡화석발굴 VR 기획서.pdf](https://github.com/user-attachments/files/35726356/VR.pdf)
