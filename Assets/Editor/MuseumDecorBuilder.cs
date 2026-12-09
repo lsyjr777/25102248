@@ -127,7 +127,7 @@ public static class MuseumDecorBuilder
 
     static void BuildCompleteSpot()
     {
-        var mgr = Object.FindFirstObjectByType<ExcavationManager>();
+        var mgr = Object.FindAnyObjectByType<ExcavationManager>();
         var lights = GameObject.Find("--- LIGHTS ---");
         Vector3 target = mgr != null && mgr.skeletonRoot != null ? mgr.skeletonRoot.position : new Vector3(0f, 0.25f, -3.4f);
         target.x = -0.1f;

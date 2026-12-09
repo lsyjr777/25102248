@@ -41,6 +41,11 @@ namespace Dino.Excavation
         public void ReturnHome()
         {
             idleTimer = 0f;
+            if ((transform.position - homePos).sqrMagnitude > 0.0025f)
+            {
+                ExcavationSfx.Play(Sfx.ToolReturn, transform.position, 0.8f);
+                ExcavationSfx.Play(Sfx.ToolReturn, homePos, 1f, 1.25f);
+            }
             if (body != null)
             {
                 body.linearVelocity = Vector3.zero;
