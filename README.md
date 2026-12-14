@@ -34,6 +34,9 @@ VR 환경에서 플레이어가 직접 고고학자가 되어 공룡 화석을 �
 ## 기획서
 ### 12.02
 [공룡화석발굴 VR 기획서.pdf](https://github.com/user-attachments/files/35726356/VR.pdf)
+### 12.14
+[25102248_이서영_공룡화석기획 변경사항.pdf](https://github.com/user-attachments/files/36310166/25102248_._.pdf)
+
 ---
 ## 최종 실행영상
 https://drive.google.com/file/d/1DebsWCa2XqF_QtkCYDnT7aKR4lJITCaG/view?usp=sharing
